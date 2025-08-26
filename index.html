@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>resumo css</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>resumo css</h1>
+
+    <nav>
+        <a href="#cascata">cascata</a>
+        <a href="#peso">peso</a>
+        <a href="#comb">combinação</a>
+        <a href="#pseudo">pseudo</a>
+        <a href="#display">display</a>
+        <a href="#padrao">padrão</a>
+        <a href="#margem">margem</a>
+        <a href="#box">box</a>
+    </nav>
+
+    <section id="cascata">
+        <h2>cascata</h2>
+        <p>quando tem varias regras, o navegador escolhe pela ordem e pela força. a ultima regra com mesmo peso vence.</p>
+    </section>
+
+    <section id="peso">
+        <h2>peso (especificidade)</h2>
+        <p>tag = fraco</p>
+        <p>classe = medio</p>
+        <p>id = forte</p>
+    </section>
+
+    <section id="comb">
+        <h2>combinação de seletores</h2>
+        <p>.area h1 = todos h1 dentro da area</p>
+        <p>.area > h1 = só os filhos diretos</p>
+        <p>.area h1 + h1 = h1 que vem logo depois do outro</p>
+    </section>
+
+    <section id="pseudo">
+        <h2>pseudo-classes</h2>
+        <p>first-child = primeiro</p>
+        <p>last-child = ultimo</p>
+        <p>nth-child() = posição</p>
+        <p>nth-of-type() = tipo especifico</p>
+    </section>
+
+    <section id="display">
+        <h2>display</h2>
+        <p>inline = fica do lado do outro, não aceita width/height</p>
+        <p>block = quebra linha e aceita margin, padding, width, height</p>
+    </section>
+
+    <section id="padrao">
+        <h2>elementos padrão</h2>
+        <p>inline = a, span, img, b, i</p>
+        <p>block = div, p, h1-h6, section, nav</p>
+    </section>
+
+    <section id="margem">
+        <h2>margin, padding e border</h2>
+        <p>margin = fora</p>
+        <p>padding = dentro</p>
+        <p>border = a linha da caixa</p>
+        <p>shorthand:</p>
+        <ul>
+            <li>1 valor = todos lados</li>
+            <li>2 valores = cima/baixo e lados</li>
+            <li>3 valores = cima, lados, baixo</li>
+            <li>4 valores = cima, direita, baixo, esquerda</li>
+        </ul>
+    </section>
+
+    <section id="box">
+        <h2>box-sizing</h2>
+        <p>content-box = conta só o conteudo</p>
+        <p>border-box = conta conteudo + padding + border junto</p>
+    </section>
+
+</body>
+</html>
